@@ -9,7 +9,7 @@ export default function ScoreSummary({ data }) {
 
       {/* Overall Score */}
       <div className="flex items-end gap-2">
-        <span className="text-5xl font-bold text-indigo-600">
+        <span className="text-2xl font-bold text-indigo-600">
           {overallScore}
         </span>
         <span className="text-gray-500 text-lg">/ 9</span>
