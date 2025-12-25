@@ -1,0 +1,10 @@
+{
+  "studentName": "Anil Kumar",
+  "overallScore": 7,
+  "skills": {
+    "pronunciation": 7.5,
+    "fluency": 6.8,
+    "vocabulary": 7.2,
+    "grammar": 6.5
+  }
+}
